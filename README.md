@@ -47,7 +47,7 @@ ResNet34-UNet : Dice global 0,797, IoU 0,663, précision 0,851, sensibilité 0,7
 ## Interface
 Interface de démonstration (Gradio) : chargement d'une angiographie, segmentation des artères (ResNet34-UNet) et détection des sténoses (U-Net, fusion de 4 YOLOv8-seg, ou accord des deux), avec seuils réglables.
 
-![Interface de démonstration](Screenshot 2026-12-14 225847.png)
+![Interface de démonstration](Screenshot%202026-12-14%20225847.png)
 
 *Outil d'aide à la lecture (projet académique), pas un diagnostic.*
 ## Utilisation
