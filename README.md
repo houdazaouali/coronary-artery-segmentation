@@ -45,8 +45,11 @@ ResNet34-UNet : Dice global 0,797, IoU 0,663, précision 0,851, sensibilité 0,7
 | U-Net ResNet34 (segmentation directe) | 0,601 | 0,384 |
 
 ## Interface
-Une interface de démonstration est incluse dans une cellule du notebook : [décrire en une phrase ce qu'elle fait, par exemple « charger une angiographie et afficher le masque prédit »].
+Interface de démonstration (Gradio) : chargement d'une angiographie, segmentation des artères (ResNet34-UNet) et détection des sténoses (U-Net, fusion de 4 YOLOv8-seg, ou accord des deux), avec seuils réglables.
 
+![Interface de démonstration](Screenshot 2026-12-14 225847.png)
+
+*Outil d'aide à la lecture (projet académique), pas un diagnostic.*
 ## Utilisation
 1. Ouvrez le notebook dans Google Colab (bouton ou fichier `.ipynb` de ce dépôt).
 2. Téléchargez ARCADE et placez-le dans votre Google Drive.
